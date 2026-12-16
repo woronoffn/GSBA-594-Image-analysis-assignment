@@ -1,0 +1,13 @@
+Image,Size (px),Brightness (0-255),Contrast,Saturation (0-255),Over-exposed %,Sharpness,Dominant colors,Scene (CLIP),Scene prob,People (YOLO),Largest person % of frame
+01_base_jumping.jpg,1280x850,110.0,56.8,49.8,3.6,2156.1,#7d7f85 #3b3b3a #cfd1d9,bridge/tower,0.9,1,44.4
+02_base_jumping.jpg,1280x2244,108.6,87.1,49.8,0.0,40.6,#251f1e #d3dbef #594444,bridge/tower,0.84,1,17.5
+03_paragliding_launch.jpg,1280x577,122.2,71.4,110.4,2.0,31723.6,#2e3732 #7797a0 #dddac4,sea cliffs,0.64,1,3.8
+04_paragliding_launch.jpg,1280x960,76.3,56.9,130.9,0.1,8225.1,#2d1a12 #735f4b #cfa482,forest,0.91,3,2.4
+05_paragliding_launch.jpg,1280x960,97.9,57.1,159.4,0.7,6546.3,#718738 #22300d #c8c994,forest,0.79,3,2.7
+06_skydiving.jpg,1280x883,144.8,24.3,157.1,0.2,1226.8,#4f96d9 #7edff7 #133643,bridge/tower,0.34,0,0.0
+07_skydiving.jpg,1200x630,143.8,91.2,39.5,12.5,426.5,#e3eaee #1e1e1f #8d786f,water,0.5,1,96.4
+08_skydiving.jpg,1280x820,135.0,17.8,114.8,0.0,72.3,#6c8abf #771f5e #e4ce47,bridge/tower,0.83,1,0.7
+09_paragliding.jpg,1280x853,156.9,60.1,56.6,0.4,869.2,#c2d1e2 #49594d #667f91,open sky,0.33,0,0.0
+10_paragliding.jpg,1280x853,120.7,25.4,203.4,0.0,723.7,#2f8edb #1fdf55 #0c1f2b,open sky,0.29,1,1.4
+11_paragliding.jpg,1280x1280,150.0,27.5,84.2,0.0,691.3,#8ea0bf #5a520e #c5a957,open sky,0.4,0,0.0
+12_mountaineering.jpg,1280x1471,154.9,50.4,70.7,0.1,306.9,#859ec2 #4e5d82 #e8e7eb,snow,0.84,4,0.7

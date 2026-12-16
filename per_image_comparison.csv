@@ -1,0 +1,13 @@
+Image,YOLOv8s: objects (max prob),YOLOv8s: secs,Faster R-CNN: objects (max prob),Faster R-CNN: secs,DETR: objects (max prob),DETR: secs
+01_base_jumping.jpg,1 person (0.94),0.2,"5 car (0.73), 5 person (1.00), 2 train (0.72), 2 truck (0.69)",7.55,1 person (1.00),3.27
+02_base_jumping.jpg,1 person (0.86),0.23,"1 boat (0.62), 1 person (0.80)",8.31,1 person (0.91),3.3
+03_paragliding_launch.jpg,1 person (0.54),0.19,"7 person (1.00), 2 bottle (0.87), 1 bench (0.70), 1 tv (0.56), 1 umbrella (0.81)",6.9,"9 person (1.00), 2 bench (0.69), 2 umbrella (0.89), 2 bottle (0.66), 1 backpack (0.85), 1 dining table (0.90)",2.59
+04_paragliding_launch.jpg,3 person (0.79),0.26,"4 person (1.00), 2 backpack (0.81), 2 kite (0.55), 2 boat (0.81), 1 bench (0.94), 1 tv (0.67)",7.1,"5 person (1.00), 1 boat (0.81), 1 horse (0.98)",2.75
+05_paragliding_launch.jpg,"3 person (0.87), 2 backpack (0.62)",0.22,"9 person (1.00), 4 backpack (0.99), 1 handbag (0.88), 1 kite (0.93)",7.03,"7 person (1.00), 2 backpack (0.99), 2 kite (0.85), 1 handbag (0.96)",2.73
+06_skydiving.jpg,1 kite (0.57),0.3,"4 person (1.00), 2 kite (0.93), 1 backpack (0.87)",7.48,"8 person (1.00), 1 kite (0.99)",3.16
+07_skydiving.jpg,1 person (0.88),0.31,1 person (0.99),7.38,"1 cell phone (0.78), 1 person (1.00)",3.09
+08_skydiving.jpg,"1 kite (0.95), 1 person (0.79)",0.33,"2 kite (0.99), 2 person (1.00)",7.61,"3 kite (1.00), 2 person (1.00)",3.05
+09_paragliding.jpg,1 kite (0.92),0.3,"2 backpack (0.76), 1 kite (1.00), 1 person (0.99)",7.64,"2 kite (0.93), 1 person (1.00)",2.78
+10_paragliding.jpg,"1 kite (0.88), 1 person (0.67)",0.32,"1 kite (1.00), 1 person (1.00)",7.46,"1 kite (0.93), 1 person (0.93)",1.5
+11_paragliding.jpg,1 kite (0.94),0.45,"2 person (0.99), 1 kite (0.98)",6.12,"4 person (0.93), 1 kite (1.00)",0.78
+12_mountaineering.jpg,"4 person (0.80), 2 backpack (0.65)",0.46,"4 backpack (1.00), 4 person (1.00), 1 skis (0.63)",6.61,"5 backpack (0.99), 5 person (1.00), 3 skis (0.84)",1.73

@@ -1,0 +1,17 @@
+label,YOLOv8s,Faster R-CNN,DETR,total
+person,16,41,45,102
+backpack,4,13,8,25
+kite,5,10,10,25
+car,0,5,0,5
+bottle,0,2,2,4
+skis,0,1,3,4
+boat,0,3,1,4
+bench,0,2,2,4
+umbrella,0,1,2,3
+truck,0,2,0,2
+handbag,0,1,1,2
+train,0,2,0,2
+tv,0,2,0,2
+cell phone,0,0,1,1
+dining table,0,0,1,1
+horse,0,0,1,1

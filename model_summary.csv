@@ -1,0 +1,4 @@
+Model,Load time (s),Avg time per image (s),Total objects detected,Avg objects per image,Avg probability,Min probability,Distinct object types,Images with a person
+YOLOv8s,0.2,0.3,25,2.1,0.753,0.532,3,9
+Faster R-CNN,2.0,7.27,85,7.1,0.821,0.505,13,12
+DETR,1.6,2.56,77,6.4,0.861,0.51,12,12
