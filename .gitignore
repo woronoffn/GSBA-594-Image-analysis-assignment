@@ -1,0 +1,11 @@
+images/
+*.jpg
+*.jpeg
+*.png
+!results/*.png
+*.pt
+.env
+__pycache__/
+.ipynb_checkpoints/
+run_log.txt
+*.docx

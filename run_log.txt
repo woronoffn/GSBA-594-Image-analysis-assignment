@@ -1,0 +1,103 @@
+Installing ultralytics and python-docx... 
+Collecting ultralytics
+  Downloading ultralytics-8.4.239-py3-none-any.whl.metadata (46 kB)
+Collecting python-docx
+  Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: numpy>=1.23.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (2.4.6)
+Requirement already satisfied: matplotlib>=3.3.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (3.11.2)
+Requirement already satisfied: opencv-python!=4.13.0.90,>=4.7.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (5.1.0.95)
+Requirement already satisfied: pillow>=7.1.2 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (13.0.0)
+Requirement already satisfied: requests>=2.23.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (2.34.2)
+Requirement already satisfied: torch>=1.8.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (2.15.0)
+Collecting torchvision>=0.9.0 (from ultralytics)
+  Downloading torchvision-0.29.2-py3-none-win_amd64.whl.metadata (5.7 kB)
+Requirement already satisfied: psutil>=5.8.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from ultralytics) (7.2.2)
+Collecting polars>=0.20.4 (from ultralytics)
+  Downloading polars-2.2.0-py3-none-any.whl.metadata (12 kB)
+Collecting nvidia-ml-py>=12.0.0 (from ultralytics)
+  Downloading nvidia_ml_py-13.620.70-py3-none-any.whl.metadata (9.7 kB)
+Collecting ultralytics-thop>=2.2.4 (from ultralytics)
+  Downloading ultralytics_thop-2.2.5-py3-none-any.whl.metadata (14 kB)
+Collecting ultralytics-platform>=0.2.0 (from ultralytics)
+  Downloading ultralytics_platform-0.2.7-py3-none-any.whl.metadata (18 kB)
+Collecting lxml>=3.1.0 (from python-docx)
+  Downloading lxml-6.2.1-cp311-cp311-win_amd64.whl.metadata (4.7 kB)
+Requirement already satisfied: typing_extensions>=4.9.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from python-docx) (4.16.0)
+Requirement already satisfied: contourpy>=1.0.1 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (1.3.3)
+Requirement already satisfied: cycler>=0.10 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (0.12.1)
+Requirement already satisfied: fonttools>=4.28.2 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (4.68.0)
+Requirement already satisfied: kiwisolver>=1.3.1 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (1.5.1)
+Requirement already satisfied: packaging>=20.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (26.3)
+Requirement already satisfied: pyparsing>=3 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (3.3.3)
+Requirement already satisfied: python-dateutil>=2.7 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from matplotlib>=3.3.0->ultralytics) (4.0.0)
+Collecting polars-runtime-32==2.2.0 (from polars>=0.20.4->ultralytics)
+  Downloading polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl.metadata (1.5 kB)
+Requirement already satisfied: tzdata in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from python-dateutil>=2.7->matplotlib>=3.3.0->ultralytics) (2026.6)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from requests>=2.23.0->ultralytics) (3.5.2)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from requests>=2.23.0->ultralytics) (3.20)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from requests>=2.23.0->ultralytics) (2.8.0)
+Requirement already satisfied: certifi>=2023.5.7 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from requests>=2.23.0->ultralytics) (2026.11.20)
+Requirement already satisfied: filelock in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (4.2.12)
+Requirement already satisfied: setuptools>=77.0.3 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (84.2.1)
+Requirement already satisfied: sympy>=1.13.3 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (3.6.1)
+Requirement already satisfied: jinja2 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from torch>=1.8.0->ultralytics) (2026.9.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from sympy>=1.13.3->torch>=1.8.0->ultralytics) (1.3.0)
+Collecting httpx2>=2.18.1 (from ultralytics-platform>=0.2.0->ultralytics)
+  Downloading httpx2-2.18.1-py3-none-any.whl.metadata (9.7 kB)
+Requirement already satisfied: anyio>=4.10 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from httpx2>=2.18.1->ultralytics-platform>=0.2.0->ultralytics) (4.16.0)
+Collecting httpcore2==2.18.1 (from httpx2>=2.18.1->ultralytics-platform>=0.2.0->ultralytics)
+  Downloading httpcore2-2.18.1-py3-none-any.whl.metadata (31 kB)
+Requirement already satisfied: truststore>=0.10 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from httpx2>=2.18.1->ultralytics-platform>=0.2.0->ultralytics) (0.10.5)
+Requirement already satisfied: h11>=0.16 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from httpcore2==2.18.1->httpx2>=2.18.1->ultralytics-platform>=0.2.0->ultralytics) (0.16.0)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages (from jinja2->torch>=1.8.0->ultralytics) (3.0.4)
+Downloading ultralytics-8.4.239-py3-none-any.whl (1.5 MB)
+   ---------------------------------------- 1.5/1.5 MB 8.8 MB/s  0:00:00
+Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+Downloading lxml-6.2.1-cp311-cp311-win_amd64.whl (4.1 MB)
+   ---------------------------------------- 4.1/4.1 MB 20.5 MB/s  0:00:00
+Downloading nvidia_ml_py-13.620.70-py3-none-any.whl (58 kB)
+Downloading polars-2.2.0-py3-none-any.whl (1.0 MB)
+   ---------------------------------------- 1.0/1.0 MB 16.4 MB/s  0:00:00
+Downloading polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl (51.3 MB)
+   ---------------------------------------- 51.3/51.3 MB 39.4 MB/s  0:00:01
+Downloading torchvision-0.29.2-py3-none-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 10.2 MB/s  0:00:00
+Downloading ultralytics_platform-0.2.7-py3-none-any.whl (108 kB)
+Downloading httpx2-2.18.1-py3-none-any.whl (99 kB)
+Downloading httpcore2-2.18.1-py3-none-any.whl (87 kB)
+Downloading ultralytics_thop-2.2.5-py3-none-any.whl (32 kB)
+Installing collected packages: nvidia-ml-py, polars-runtime-32, lxml, httpcore2, python-docx, polars, httpx2, ultralytics-thop, ultralytics-platform, torchvision, ultralytics
+  Attempting uninstall: httpcore2
+    Found existing installation: httpcore2 2.16.2
+    Uninstalling httpcore2-2.16.2:
+      Successfully uninstalled httpcore2-2.16.2
+  Attempting uninstall: httpx2
+    Found existing installation: httpx2 2.16.2
+    Uninstalling httpx2-2.16.2:
+      Successfully uninstalled httpx2-2.16.2
+
+Successfully installed httpcore2-2.18.1 httpx2-2.18.1 lxml-6.2.1 nvidia-ml-py-13.620.70 polars-2.2.0 polars-runtime-32-2.2.0 python-docx-1.2.0 torchvision-0.29.2 ultralytics-8.4.239 ultralytics-platform-0.2.7 ultralytics-thop-2.2.5
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+Downloading images... 
+saved 01_base_jumping.jpg  <- File:BASE Jumping from Sapphire Tower in Istanbul.jpg
+  skipped File:04KJER0243.jpg 429
+saved 02_base_jumping.jpg  <- File:Base jumping accident.jpg
+saved 03_paragliding_launch.jpg  <- File:Paragliding Launch Site.jpg
+saved 04_paragliding_launch.jpg  <- File:Paragliding ready for the launch.jpg
+saved 05_paragliding_launch.jpg  <- File:Paragliding launch preparations.jpg
+
+5 images saved to C:\Users\nworo\Downloads\adventure-object-detection\adventure-object-detection\images (credits in images/credits.csv)
+Running notebook (about 5-10 minutes)... 
+[NbConvertApp] Converting notebook object_detection_comparison.ipynb to notebook
+C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages\nbformat\validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+C:\Users\nworo\anaconda3\envs\breakout\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 1934431 bytes to object_detection_comparison.ipynb
+Saved GSBA594_Take_Home_Woronoff.docx
+Done, tell Claude 

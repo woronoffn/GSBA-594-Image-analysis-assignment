@@ -1,0 +1,13 @@
+torch
+torchvision
+ultralytics
+transformers
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+requests
+jupyter
+python-docx
